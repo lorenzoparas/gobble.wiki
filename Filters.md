@@ -1,3 +1,5 @@
+Filters:
+
 - Type of major food
 - Price - exact number
 - Location
